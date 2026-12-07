@@ -1,0 +1,241 @@
+order_id,order_date,region,product,category,units_sold,unit_price_ksh,discount_pct,payment_method,sales_channel,customer_type,returned
+ORD1087,2026-01-01,Nakuru,Office Chair,Furniture,2,13717.56,0.1,Card,Online,Returning,False
+ORD1091,2026-01-01,Nairobi,Headphones,Electronics,6,4560.94,0.0,Card,In-store,Returning,False
+ORD1205,2026-01-01,Mombasa,Desk,Furniture,3,22821.8,0.0,Cash,Online,Returning,False
+ORD1067,2026-01-02,Nairobi,Desk,Furniture,3,22470.87,0.2,Cash,In-store,Returning,False
+ORD1086,2026-01-02,Nairobi,Laptop,Electronics,1,60950.55,0.05,M-Pesa,In-store,Returning,False
+ORD1117,2026-01-04,Nairobi,Headphones,Electronics,1,4700.27,0.15,M-Pesa,In-store,New,False
+ORD1016,2026-01-05,Eldoret,Headphones,Electronics,2,4703.57,0.0,M-Pesa,In-store,Returning,False
+ORD1232,2026-01-06,Nairobi,Smartphone,Electronics,1,32921.78,0.0,Cash,Online,Returning,False
+ORD1193,2026-01-06,Nairobi,Pen Pack,Stationery,5,232.04,0.1,M-Pesa,In-store,Returning,False
+ORD1047,2026-01-06,Nairobi,Pen Pack,Stationery,1,261.07,0.0,Card,In-store,New,False
+ORD1240,2026-01-07,Nakuru,Smartphone,Electronics,3,32524.34,0.15,M-Pesa,Online,Returning,False
+ORD1147,2026-01-07,Kisumu,Desk,Furniture,2,20333.39,0.1,Card,In-store,Returning,False
+ORD1051,2026-01-08,Eldoret,Laptop,Electronics,3,61600.53,0.0,M-Pesa,In-store,Returning,False
+ORD1004,2026-01-08,Nairobi,Office Chair,Furniture,2,15067.85,0.2,M-Pesa,Online,Returning,False
+ORD1141,2026-01-08,Nairobi,Office Chair,Furniture,1,15540.86,0.05,Card,Online,Returning,False
+ORD1166,2026-01-10,Eldoret,Desk,Furniture,2,23396.58,0.05,M-Pesa,In-store,Returning,False
+ORD1212,2026-01-10,Mombasa,Laptop,Electronics,1,68627.44,0.0,Cash,In-store,Returning,False
+ORD1048,2026-01-10,Kisumu,Smartphone,Electronics,3,30661.39,0.1,M-Pesa,In-store,Returning,False
+ORD1031,2026-01-11,Nairobi,Notebook,Stationery,1,182.62,0.1,M-Pesa,Online,Returning,False
+ORD1064,2026-01-11,Nairobi,Desk,Furniture,2,21431.37,0.1,M-Pesa,In-store,Returning,False
+ORD1175,2026-01-15,Nairobi,Pen Pack,Stationery,2,249.77,0.0,Cash,In-store,Returning,False
+ORD1202,2026-01-16,Nairobi,Office Chair,Furniture,1,15063.54,0.0,Card,In-store,Returning,False
+ORD1145,2026-01-18,Nairobi,Desk,Furniture,3,21609.62,0.0,Cash,In-store,New,False
+ORD1129,2026-01-18,Nairobi,Backpack,Accessories,2,2606.25,0.0,M-Pesa,In-store,Returning,False
+ORD1013,2026-01-18,Eldoret,Laptop,Electronics,2,61904.58,0.0,Cash,Online,Returning,False
+ORD1097,2026-01-19,Eldoret,Office Chair,Furniture,4,15191.59,0.0,M-Pesa,In-store,New,True
+ORD1227,2026-01-19,Nakuru,Notebook,Stationery,5,166.24,0.05,Card,Online,Returning,False
+ORD1216,2026-01-19,Mombasa,Laptop,Electronics,2,62353.89,0.0,M-Pesa,In-store,Returning,False
+ORD1140,2026-01-20,Nairobi,Pen Pack,Stationery,2,234.88,0.15,Card,In-store,Returning,True
+ORD1109,2026-01-22,Eldoret,Office Chair,Furniture,1,14750.86,0.05,M-Pesa,In-store,New,True
+ORD1197,2026-01-22,Nairobi,Smartphone,Electronics,6,29819.18,0.0,Card,In-store,Returning,False
+ORD1108,2026-01-23,Eldoret,Headphones,Electronics,2,4826.31,0.0,Cash,Online,New,False
+ORD1025,2026-01-24,Nairobi,Pen Pack,Stationery,5,245.9,0.0,M-Pesa,In-store,Returning,False
+ORD1005,2026-01-24,Mombasa,Office Chair,Furniture,1,14893.97,0.0,Card,In-store,New,False
+ORD1133,2026-01-25,Kisumu,Pen Pack,Stationery,1,245.72,0.15,Bank Transfer,In-store,New,False
+ORD1125,2026-01-25,Nakuru,Backpack,Accessories,1,2972.41,0.1,M-Pesa,In-store,New,False
+ORD1118,2026-01-26,Nairobi,Pen Pack,Stationery,2,266.41,0.0,M-Pesa,In-store,Returning,False
+ORD1224,2026-01-26,Nairobi,Headphones,Electronics,2,4174.11,0.0,M-Pesa,In-store,Returning,False
+ORD1053,2026-01-27,Mombasa,Smartphone,Electronics,1,31867.74,0.0,M-Pesa,Online,New,False
+ORD1011,2026-01-28,Kisumu,Backpack,Accessories,1,2746.7,0.0,Cash,Online,New,False
+ORD1059,2026-01-28,Kisumu,Notebook,Stationery,1,176.11,0.2,Bank Transfer,In-store,New,False
+ORD1222,2026-01-28,Nairobi,Desk,Furniture,2,21435.87,0.0,M-Pesa,In-store,New,False
+ORD1079,2026-01-29,Nakuru,Smartphone,Electronics,1,32314.83,0.1,Card,In-store,Returning,True
+ORD1156,2026-01-29,Mombasa,Backpack,Accessories,4,2830.22,0.0,M-Pesa,Online,Returning,False
+ORD1050,2026-01-29,Kisumu,Office Chair,Furniture,1,13968.16,0.1,Bank Transfer,In-store,New,False
+ORD1152,2026-01-30,Kisumu,Desk,Furniture,1,22417.88,0.0,M-Pesa,In-store,New,False
+ORD1040,2026-02-01,Mombasa,Smartphone,Electronics,2,31825.84,0.05,Card,In-store,Returning,False
+ORD1137,2026-02-01,Eldoret,Pen Pack,Stationery,2,249.04,0.15,M-Pesa,Online,Returning,False
+ORD1157,2026-02-04,Nairobi,Pen Pack,Stationery,5,233.77,0.15,Cash,In-store,Returning,False
+ORD1153,2026-02-04,Nairobi,Desk,Furniture,1,23574.57,0.0,Card,In-store,New,False
+ORD1023,2026-02-05,Nairobi,Laptop,Electronics,3,69906.99,0.05,M-Pesa,Online,New,False
+ORD1162,2026-02-06,Nakuru,Pen Pack,Stationery,2,264.57,0.15,M-Pesa,Online,New,False
+ORD1132,2026-02-07,Nakuru,Notebook,Stationery,1,168.08,0.0,M-Pesa,In-store,Returning,True
+ORD1181,2026-02-07,Mombasa,Smartphone,Electronics,3,29895.9,0.0,Cash,Online,New,False
+ORD1194,2026-02-09,Mombasa,Headphones,Electronics,3,4316.9,0.0,M-Pesa,In-store,Returning,False
+ORD1176,2026-02-10,Nakuru,Notebook,Stationery,4,194.25,0.15,Card,Online,Returning,False
+ORD1185,2026-02-10,Nakuru,Backpack,Accessories,1,2591.73,0.0,Cash,In-store,New,False
+ORD1164,2026-02-11,Kisumu,Pen Pack,Stationery,1,267.47,0.0,M-Pesa,In-store,Returning,False
+ORD1211,2026-02-11,Nakuru,Laptop,Electronics,2,60020.02,0.0,M-Pesa,In-store,New,False
+ORD1019,2026-02-11,Nairobi,Backpack,Accessories,2,2742.17,0.1,Card,Online,Returning,False
+ORD1161,2026-02-12,Nairobi,Laptop,Electronics,1,60458.62,0.0,Cash,In-store,Returning,False
+ORD1183,2026-02-14,Kisumu,Laptop,Electronics,3,60817.0,0.05,M-Pesa,Online,Returning,False
+ORD1189,2026-02-14,Kisumu,Pen Pack,Stationery,2,250.92,0.0,Card,In-store,Returning,False
+ORD1121,2026-02-14,Eldoret,Pen Pack,Stationery,5,263.73,0.2,Cash,In-store,Returning,False
+ORD1106,2026-02-14,Kisumu,Smartphone,Electronics,4,33917.82,0.0,M-Pesa,Online,New,False
+ORD1119,2026-02-16,Kisumu,Notebook,Stationery,1,193.71,0.0,Cash,Online,Returning,False
+ORD1199,2026-02-17,Nairobi,Pen Pack,Stationery,1,263.68,0.0,Cash,In-store,New,False
+ORD1022,2026-02-17,Eldoret,Office Chair,Furniture,1,13624.8,0.1,M-Pesa,Online,Returning,False
+ORD1230,2026-02-18,Mombasa,Backpack,Accessories,1,2765.8,0.15,M-Pesa,In-store,New,False
+ORD1092,2026-02-19,Nairobi,Smartphone,Electronics,2,30949.15,0.1,Card,Online,Returning,False
+ORD1112,2026-02-20,Nairobi,Headphones,Electronics,2,4232.9,0.0,Cash,In-store,Returning,False
+ORD1058,2026-02-20,Nairobi,Laptop,Electronics,1,63064.49,0.1,M-Pesa,In-store,Returning,False
+ORD1225,2026-02-20,Nairobi,Headphones,Electronics,2,4409.08,0.1,M-Pesa,Online,New,False
+ORD1188,2026-02-22,Nairobi,Desk,Furniture,1,22010.12,0.05,Cash,In-store,Returning,False
+ORD1102,2026-02-23,Nakuru,Smartphone,Electronics,4,34056.41,0.2,Bank Transfer,In-store,New,False
+ORD1074,2026-02-24,Mombasa,Backpack,Accessories,1,2699.12,0.15,M-Pesa,Online,New,False
+ORD1171,2026-02-25,Nairobi,Smartphone,Electronics,2,33049.74,0.0,M-Pesa,In-store,Returning,False
+ORD1103,2026-02-25,Mombasa,Backpack,Accessories,1,2954.92,0.05,M-Pesa,Online,New,False
+ORD1200,2026-02-25,Nairobi,Smartphone,Electronics,2,34098.16,0.0,Cash,Online,Returning,False
+ORD1173,2026-02-26,Nairobi,Smartphone,Electronics,1,31686.77,0.0,M-Pesa,Online,Returning,False
+ORD1090,2026-02-27,Eldoret,Pen Pack,Stationery,2,235.04,0.0,Cash,Online,Returning,True
+ORD1089,2026-02-27,Nairobi,Notebook,Stationery,1,175.58,0.0,M-Pesa,In-store,Returning,False
+ORD1078,2026-02-28,Eldoret,Desk,Furniture,2,22852.96,0.05,Cash,Online,New,False
+ORD1036,2026-03-01,Nairobi,Notebook,Stationery,2,174.15,0.15,Card,In-store,New,False
+ORD1085,2026-03-01,Eldoret,Notebook,Stationery,1,178.87,0.1,M-Pesa,Online,New,False
+ORD1015,2026-03-01,Nairobi,Smartphone,Electronics,1,32448.74,0.0,Card,In-store,New,False
+ORD1144,2026-03-01,Mombasa,Pen Pack,Stationery,2,248.47,0.1,Cash,Online,New,False
+ORD1215,2026-03-05,Kisumu,Laptop,Electronics,1,64367.46,0.05,Cash,In-store,Returning,False
+ORD1139,2026-03-07,Nairobi,Headphones,Electronics,1,4330.66,0.05,M-Pesa,In-store,Returning,False
+ORD1237,2026-03-10,Nairobi,Backpack,Accessories,1,2722.91,0.0,M-Pesa,Online,Returning,True
+ORD1098,2026-03-10,Kisumu,Backpack,Accessories,4,2752.79,0.0,Cash,In-store,Returning,False
+ORD1043,2026-03-11,Kisumu,Notebook,Stationery,2,192.56,0.1,M-Pesa,Online,Returning,False
+ORD1035,2026-03-11,Kisumu,Pen Pack,Stationery,1,235.59,0.05,M-Pesa,Online,Returning,False
+ORD1124,2026-03-12,Eldoret,Laptop,Electronics,1,61401.22,0.0,Cash,In-store,Returning,False
+ORD1095,2026-03-13,Kisumu,Notebook,Stationery,1,193.29,0.0,M-Pesa,In-store,Returning,False
+ORD1083,2026-03-13,Nairobi,Office Chair,Furniture,1,13600.0,0.15,M-Pesa,In-store,Returning,False
+ORD1226,2026-03-13,Nakuru,Headphones,Electronics,1,4521.92,0.05,M-Pesa,In-store,New,False
+ORD1076,2026-03-13,Eldoret,Laptop,Electronics,2,61197.42,0.0,M-Pesa,Online,New,False
+ORD1131,2026-03-13,Kisumu,Office Chair,Furniture,1,15085.4,0.05,Card,In-store,Returning,False
+ORD1178,2026-03-14,Nakuru,Pen Pack,Stationery,2,237.68,0.0,Card,Online,Returning,False
+ORD1010,2026-03-15,Nakuru,Office Chair,Furniture,1,13392.69,0.0,Cash,In-store,New,False
+ORD1182,2026-03-16,Mombasa,Desk,Furniture,4,22500.73,0.1,Bank Transfer,In-store,Returning,False
+ORD1168,2026-03-18,Nakuru,Desk,Furniture,2,22832.74,0.05,M-Pesa,In-store,New,False
+ORD1167,2026-03-19,Kisumu,Backpack,Accessories,4,2858.72,0.0,Cash,In-store,Returning,False
+ORD1062,2026-03-20,Mombasa,Laptop,Electronics,1,61681.64,0.15,M-Pesa,Online,New,False
+ORD1084,2026-03-20,Nakuru,Office Chair,Furniture,4,13944.01,0.0,M-Pesa,In-store,Returning,False
+ORD1165,2026-03-21,Eldoret,Backpack,Accessories,2,2790.12,0.0,M-Pesa,In-store,New,False
+ORD1229,2026-03-23,Nakuru,Laptop,Electronics,1,64789.9,0.2,M-Pesa,Online,New,True
+ORD1002,2026-03-23,Nairobi,Pen Pack,Stationery,5,255.75,0.1,M-Pesa,Online,Returning,False
+ORD1172,2026-03-23,Nakuru,Smartphone,Electronics,1,31287.35,0.0,M-Pesa,In-store,New,False
+ORD1029,2026-03-24,Nairobi,Headphones,Electronics,1,4677.13,0.1,M-Pesa,Online,Returning,False
+ORD1122,2026-03-24,Nairobi,Notebook,Stationery,2,173.93,0.0,Cash,In-store,New,False
+ORD1159,2026-03-24,Nairobi,Office Chair,Furniture,1,14248.3,0.0,M-Pesa,In-store,Returning,False
+ORD1101,2026-03-26,Nairobi,Laptop,Electronics,1,64807.51,0.2,Cash,In-store,New,False
+ORD1017,2026-03-27,Nairobi,Desk,Furniture,1,22072.77,0.0,M-Pesa,In-store,Returning,False
+ORD1096,2026-03-27,Kisumu,Headphones,Electronics,4,4412.92,0.05,Cash,In-store,Returning,False
+ORD1055,2026-03-27,Nairobi,Office Chair,Furniture,2,14652.59,0.1,Cash,In-store,New,False
+ORD1204,2026-03-29,Eldoret,Notebook,Stationery,2,179.09,0.2,M-Pesa,Online,New,False
+ORD1070,2026-03-30,Eldoret,Backpack,Accessories,2,3014.11,0.0,Card,Online,Returning,False
+ORD1234,2026-03-31,Nairobi,Desk,Furniture,1,22869.83,0.0,Card,In-store,Returning,False
+ORD1142,2026-03-31,Eldoret,Desk,Furniture,1,21639.29,0.05,M-Pesa,Online,New,False
+ORD1174,2026-04-01,Kisumu,Headphones,Electronics,4,4859.16,0.05,Card,In-store,Returning,False
+ORD1203,2026-04-01,Kisumu,Desk,Furniture,5,21971.18,0.05,Cash,In-store,New,False
+ORD1081,2026-04-03,Mombasa,Pen Pack,Stationery,1,268.39,0.0,M-Pesa,Online,New,False
+ORD1020,2026-04-04,Nairobi,Desk,Furniture,5,20819.42,0.0,M-Pesa,In-store,Returning,False
+ORD1082,2026-04-04,Nairobi,Headphones,Electronics,1,4220.35,0.0,M-Pesa,In-store,New,False
+ORD1057,2026-04-05,Nakuru,Notebook,Stationery,1,189.72,0.05,M-Pesa,Online,Returning,False
+ORD1136,2026-04-05,Nairobi,Smartphone,Electronics,2,32904.46,0.0,M-Pesa,Online,Returning,False
+ORD1033,2026-04-05,Nairobi,Backpack,Accessories,3,2599.28,0.15,M-Pesa,In-store,Returning,True
+ORD1208,2026-04-06,Kisumu,Laptop,Electronics,4,69502.51,0.0,M-Pesa,In-store,New,False
+ORD1170,2026-04-06,Eldoret,Headphones,Electronics,3,4649.87,0.0,M-Pesa,In-store,New,False
+ORD1028,2026-04-07,Kisumu,Headphones,Electronics,4,4574.24,0.0,M-Pesa,In-store,Returning,False
+ORD1149,2026-04-08,Eldoret,Smartphone,Electronics,5,33820.89,0.0,Cash,In-store,Returning,False
+ORD1126,2026-04-10,Mombasa,Desk,Furniture,2,22537.46,0.2,Bank Transfer,In-store,New,False
+ORD1056,2026-04-10,Mombasa,Headphones,Electronics,2,4399.67,0.05,Cash,In-store,Returning,False
+ORD1018,2026-04-11,Nairobi,Headphones,Electronics,2,4342.49,0.1,Cash,In-store,New,False
+ORD1219,2026-04-14,Nairobi,Notebook,Stationery,3,167.76,0.1,Card,In-store,Returning,False
+ORD1196,2026-04-15,Nairobi,Backpack,Accessories,6,2980.5,0.15,M-Pesa,Online,New,False
+ORD1063,2026-04-17,Mombasa,Backpack,Accessories,1,2685.16,0.1,Cash,In-store,Returning,False
+ORD1135,2026-04-19,Mombasa,Backpack,Accessories,1,2763.56,0.1,Card,In-store,Returning,False
+ORD1177,2026-04-20,Eldoret,Pen Pack,Stationery,1,252.28,0.0,M-Pesa,Online,New,True
+ORD1088,2026-04-20,Eldoret,Backpack,Accessories,1,2940.3,0.0,Card,In-store,New,False
+ORD1201,2026-04-21,Kisumu,Office Chair,Furniture,1,14949.01,0.1,Cash,Online,Returning,False
+ORD1160,2026-04-21,Nairobi,Pen Pack,Stationery,1,238.23,0.2,M-Pesa,In-store,Returning,True
+ORD1120,2026-04-21,Mombasa,Backpack,Accessories,5,2958.59,0.0,M-Pesa,In-store,Returning,False
+ORD1054,2026-04-21,Kisumu,Pen Pack,Stationery,1,246.35,0.0,Cash,Online,New,False
+ORD1111,2026-04-23,Nakuru,Notebook,Stationery,3,171.7,0.15,M-Pesa,In-store,New,True
+ORD1169,2026-04-24,Nakuru,Headphones,Electronics,4,4336.26,0.0,Bank Transfer,Online,New,False
+ORD1206,2026-04-24,Nairobi,Office Chair,Furniture,2,14296.44,0.1,M-Pesa,In-store,Returning,False
+ORD1066,2026-04-25,Nairobi,Notebook,Stationery,1,171.12,0.0,Card,In-store,New,False
+ORD1077,2026-04-25,Nairobi,Backpack,Accessories,1,3005.73,0.1,M-Pesa,Online,Returning,False
+ORD1210,2026-04-26,Nairobi,Desk,Furniture,3,21414.1,0.0,M-Pesa,Online,Returning,False
+ORD1052,2026-04-26,Mombasa,Headphones,Electronics,1,4821.14,0.0,Cash,In-store,Returning,True
+ORD1116,2026-04-28,Nairobi,Smartphone,Electronics,1,31693.06,0.0,M-Pesa,In-store,Returning,False
+ORD1134,2026-04-29,Nairobi,Office Chair,Furniture,3,14654.1,0.05,Card,In-store,New,False
+ORD1130,2026-04-29,Nakuru,Headphones,Electronics,1,4245.74,0.15,Card,In-store,Returning,False
+ORD1024,2026-05-03,Nairobi,Laptop,Electronics,2,67020.33,0.05,M-Pesa,In-store,Returning,False
+ORD1179,2026-05-03,Nakuru,Headphones,Electronics,1,4338.87,0.2,M-Pesa,In-store,Returning,False
+ORD1138,2026-05-03,Nairobi,Headphones,Electronics,1,4289.03,0.0,M-Pesa,Online,Returning,False
+ORD1080,2026-05-03,Nakuru,Desk,Furniture,4,23012.32,0.0,Cash,Online,Returning,True
+ORD1073,2026-05-03,Nairobi,Headphones,Electronics,1,4784.86,0.1,M-Pesa,In-store,New,False
+ORD1049,2026-05-07,Nakuru,Pen Pack,Stationery,1,238.07,0.0,M-Pesa,In-store,Returning,False
+ORD1060,2026-05-08,Nairobi,Smartphone,Electronics,2,29494.93,0.0,M-Pesa,Online,New,False
+ORD1007,2026-05-08,Nakuru,Office Chair,Furniture,2,14659.48,0.0,M-Pesa,In-store,Returning,False
+ORD1155,2026-05-08,Nairobi,Smartphone,Electronics,4,29670.99,0.15,Card,Online,New,False
+ORD1233,2026-05-10,Mombasa,Headphones,Electronics,1,4753.89,0.05,M-Pesa,In-store,New,False
+ORD1235,2026-05-10,Eldoret,Office Chair,Furniture,1,13717.83,0.05,M-Pesa,Online,Returning,False
+ORD1014,2026-05-11,Mombasa,Office Chair,Furniture,2,14695.11,0.05,M-Pesa,In-store,New,False
+ORD1068,2026-05-11,Eldoret,Desk,Furniture,3,23291.14,0.0,Cash,In-store,Returning,False
+ORD1214,2026-05-12,Mombasa,Smartphone,Electronics,5,31969.61,0.0,M-Pesa,Online,New,False
+ORD1113,2026-05-12,Mombasa,Office Chair,Furniture,2,14731.29,0.05,Bank Transfer,Online,New,False
+ORD1195,2026-05-15,Mombasa,Headphones,Electronics,2,4463.66,0.05,M-Pesa,In-store,Returning,False
+ORD1239,2026-05-19,Nakuru,Laptop,Electronics,1,69464.12,0.0,Bank Transfer,In-store,New,False
+ORD1008,2026-05-19,Kisumu,Laptop,Electronics,2,65615.75,0.0,M-Pesa,In-store,New,False
+ORD1180,2026-05-21,Nakuru,Pen Pack,Stationery,1,263.41,0.0,M-Pesa,In-store,Returning,False
+ORD1001,2026-05-21,Mombasa,Laptop,Electronics,4,67052.63,0.0,Bank Transfer,In-store,Returning,False
+ORD1187,2026-05-22,Eldoret,Laptop,Electronics,3,64388.72,0.15,M-Pesa,In-store,Returning,False
+ORD1191,2026-05-23,Nairobi,Desk,Furniture,6,23350.03,0.0,Card,Online,Returning,False
+ORD1148,2026-05-23,Nairobi,Desk,Furniture,4,21553.17,0.05,M-Pesa,Online,Returning,False
+ORD1151,2026-05-24,Nakuru,Backpack,Accessories,1,2712.1,0.15,M-Pesa,In-store,Returning,False
+ORD1184,2026-05-25,Eldoret,Smartphone,Electronics,3,30802.08,0.0,M-Pesa,Online,Returning,False
+ORD1039,2026-05-25,Mombasa,Smartphone,Electronics,3,33510.99,0.15,M-Pesa,In-store,New,False
+ORD1006,2026-05-26,Nairobi,Office Chair,Furniture,1,14923.39,0.0,M-Pesa,Online,Returning,False
+ORD1213,2026-05-26,Eldoret,Office Chair,Furniture,1,13754.36,0.15,M-Pesa,Online,New,False
+ORD1034,2026-05-26,Nakuru,Headphones,Electronics,2,4700.88,0.0,M-Pesa,In-store,Returning,False
+ORD1150,2026-05-27,Mombasa,Office Chair,Furniture,2,15618.57,0.05,M-Pesa,Online,Returning,False
+ORD1075,2026-05-27,Eldoret,Office Chair,Furniture,1,14286.43,0.0,Cash,In-store,Returning,False
+ORD1110,2026-05-29,Nakuru,Smartphone,Electronics,2,30222.73,0.15,M-Pesa,Online,New,False
+ORD1128,2026-05-29,Nairobi,Backpack,Accessories,1,2911.47,0.1,M-Pesa,In-store,New,False
+ORD1045,2026-05-30,Nairobi,Notebook,Stationery,2,178.34,0.0,Card,In-store,New,True
+ORD1217,2026-05-30,Eldoret,Smartphone,Electronics,1,34199.41,0.0,Card,In-store,New,False
+ORD1003,2026-05-30,Kisumu,Pen Pack,Stationery,3,244.18,0.2,Card,In-store,New,False
+ORD1030,2026-05-30,Nairobi,Smartphone,Electronics,1,34155.37,0.0,M-Pesa,Online,New,False
+ORD1192,2026-05-31,Nairobi,Backpack,Accessories,1,2894.94,0.05,M-Pesa,Online,New,False
+ORD1037,2026-06-03,Kisumu,Backpack,Accessories,3,2814.66,0.05,M-Pesa,In-store,New,False
+ORD1223,2026-06-03,Mombasa,Laptop,Electronics,4,64442.45,0.2,Cash,Online,Returning,False
+ORD1207,2026-06-03,Eldoret,Office Chair,Furniture,1,14005.59,0.0,M-Pesa,In-store,Returning,True
+ORD1114,2026-06-03,Nairobi,Backpack,Accessories,1,2975.83,0.1,Bank Transfer,In-store,Returning,False
+ORD1032,2026-06-04,Nairobi,Pen Pack,Stationery,1,239.47,0.0,Cash,In-store,New,False
+ORD1186,2026-06-04,Nakuru,Desk,Furniture,1,20417.89,0.15,M-Pesa,In-store,Returning,False
+ORD1009,2026-06-04,Nairobi,Backpack,Accessories,1,2702.06,0.0,Cash,In-store,Returning,False
+ORD1104,2026-06-04,Mombasa,Laptop,Electronics,3,62878.74,0.0,M-Pesa,In-store,Returning,False
+ORD1123,2026-06-05,Nairobi,Headphones,Electronics,1,4382.01,0.1,Card,Online,Returning,False
+ORD1221,2026-06-05,Nairobi,Backpack,Accessories,4,2684.28,0.05,Card,Online,Returning,True
+ORD1231,2026-06-05,Mombasa,Notebook,Stationery,1,190.24,0.0,M-Pesa,In-store,New,False
+ORD1038,2026-06-05,Nairobi,Desk,Furniture,2,20574.74,0.1,M-Pesa,In-store,New,True
+ORD1072,2026-06-06,Kisumu,Laptop,Electronics,3,60309.22,0.0,Cash,In-store,New,False
+ORD1143,2026-06-06,Mombasa,Pen Pack,Stationery,1,246.35,0.0,Cash,In-store,Returning,False
+ORD1154,2026-06-07,Kisumu,Backpack,Accessories,1,2769.12,0.0,M-Pesa,In-store,Returning,False
+ORD1093,2026-06-08,Nairobi,Pen Pack,Stationery,2,252.14,0.0,Cash,In-store,Returning,False
+ORD1046,2026-06-09,Nairobi,Laptop,Electronics,3,60906.76,0.2,Cash,In-store,New,False
+ORD1198,2026-06-09,Kisumu,Office Chair,Furniture,2,14993.58,0.0,M-Pesa,In-store,New,False
+ORD1021,2026-06-11,Eldoret,Pen Pack,Stationery,2,242.64,0.1,Cash,Online,New,False
+ORD1042,2026-06-12,Nakuru,Notebook,Stationery,1,176.09,0.0,M-Pesa,Online,Returning,False
+ORD1065,2026-06-14,Mombasa,Office Chair,Furniture,4,14130.17,0.05,M-Pesa,Online,Returning,False
+ORD1236,2026-06-17,Nairobi,Laptop,Electronics,1,60925.79,0.0,M-Pesa,Online,New,False
+ORD1026,2026-06-17,Nairobi,Backpack,Accessories,2,2860.02,0.0,M-Pesa,In-store,Returning,False
+ORD1146,2026-06-17,Mombasa,Backpack,Accessories,2,2599.55,0.15,M-Pesa,In-store,Returning,False
+ORD1071,2026-06-17,Nakuru,Headphones,Electronics,1,4408.35,0.0,M-Pesa,In-store,Returning,False
+ORD1027,2026-06-18,Nakuru,Smartphone,Electronics,2,33457.99,0.0,M-Pesa,In-store,Returning,False
+ORD1238,2026-06-18,Mombasa,Headphones,Electronics,2,4366.5,0.1,Card,In-store,Returning,False
+ORD1041,2026-06-18,Nairobi,Smartphone,Electronics,1,29889.07,0.1,M-Pesa,In-store,Returning,False
+ORD1228,2026-06-18,Eldoret,Headphones,Electronics,1,4460.36,0.05,M-Pesa,Online,Returning,False
+ORD1099,2026-06-19,Mombasa,Desk,Furniture,1,21567.77,0.0,M-Pesa,Online,Returning,False
+ORD1107,2026-06-20,Eldoret,Laptop,Electronics,3,65183.68,0.05,M-Pesa,In-store,Returning,False
+ORD1105,2026-06-20,Nairobi,Desk,Furniture,4,20593.39,0.0,Card,Online,Returning,False
+ORD1158,2026-06-20,Nairobi,Headphones,Electronics,3,4532.89,0.05,Card,In-store,Returning,False
+ORD1163,2026-06-21,Nairobi,Desk,Furniture,3,22142.48,0.0,M-Pesa,In-store,Returning,False
+ORD1115,2026-06-21,Nairobi,Headphones,Electronics,3,4430.26,0.05,Cash,In-store,Returning,False
+ORD1100,2026-06-22,Nairobi,Laptop,Electronics,1,67636.45,0.15,M-Pesa,Online,New,False
+ORD1044,2026-06-22,Nairobi,Pen Pack,Stationery,4,255.48,0.0,Cash,In-store,New,False
+ORD1012,2026-06-24,Eldoret,Headphones,Electronics,2,4331.43,0.2,Card,In-store,Returning,False
+ORD1069,2026-06-25,Eldoret,Office Chair,Furniture,1,15042.31,0.1,M-Pesa,Online,New,False
+ORD1218,2026-06-25,Eldoret,Notebook,Stationery,6,181.45,0.0,Card,In-store,Returning,False
+ORD1220,2026-06-25,Kisumu,Backpack,Accessories,1,2654.31,0.0,M-Pesa,In-store,Returning,False
+ORD1127,2026-06-26,Nairobi,Laptop,Electronics,2,64217.68,0.0,Cash,Online,Returning,False
+ORD1094,2026-06-27,Nairobi,Notebook,Stationery,2,165.96,0.1,M-Pesa,In-store,New,False
+ORD1209,2026-06-28,Eldoret,Smartphone,Electronics,4,33528.06,0.0,M-Pesa,In-store,Returning,False
+ORD1190,2026-06-28,Nairobi,Smartphone,Electronics,2,31866.54,0.2,M-Pesa,In-store,Returning,False
+ORD1061,2026-06-29,Mombasa,Backpack,Accessories,3,3019.66,0.0,M-Pesa,In-store,New,False
